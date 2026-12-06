@@ -2,6 +2,16 @@
 
 Reddit: [Automating Financial News and Economic Indicator Analysis (RSS, API) — regexp and semantic highlighting](https://www.reddit.com/user/TextRepulsive940/comments/1ydx0ug/automating_financial_news_and_economic_indicator/)
 
+## Contents
+
+- [Tags](#tags)
+- [Triggers](#triggers)
+- [Groups by Emoji](#groups-by-emoji)
+  - [Tags](#tags-1)
+  - [Triggers](#triggers-1)
+- [Exceptions](#exceptions)
+- [RSS URLs](#rss-urls)
+
 ## Tags
 
 🟡 золот** | 🔋 мед* | 🚗 паллади* | 🚗 платин* | 🛢️ нефт** | 🛢️ НПЗ | 🛢️ ОПЕК | ⛽️ газ** | ⛽️ СПГ | 💲 курс доллара | 💲 индекс доллара | 💲 валютн*** | ☕️ кофе | 🍫 какао | 🌱 сахар* | 🌾 пшениц** | 🪙 ЦБ | 🪙 О чем говорят тренды | 🪙 Инфляционные ожидания | 🪙 денежные агрегаты | 🪙 ключев** ставк* | 🪙 индекс* потребительских цен | 🪙 ОФЗ | 🪙 налоговы* период** | 🪙 ликвидност* банковск**** | 🔉 пресс-конференци* | 🏦 Уолл-стрит | 🇺🇸 США | 🇺🇸 Трамп** | 🔒 санкци* | 🇨🇳 Кита** | 🇮🇷 Иран** | 🤝 переговор** | 🇺🇸 Уиткофф**
