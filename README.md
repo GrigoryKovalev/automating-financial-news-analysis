@@ -124,7 +124,7 @@ I display the GPR\_AI emoji in the news feed "😐 E-indicators", while detailed
 
 ### Groups by Emoji
 
-#### Tags
+#### Tags groups
 
 🟡 золот** | Полюс* | Gold
 
@@ -186,7 +186,7 @@ I display the GPR\_AI emoji in the news feed "😐 E-indicators", while detailed
 
 🇧🇷 Brazilian real
 
-#### Triggers
+#### Triggers groups
 
 👉 совет** директоров | собрание* акционеров | ВОСА | МСФО | РСБУ | дивиденд** | байбэк | допэмисси* | сплит | buyback | dividend*
 
