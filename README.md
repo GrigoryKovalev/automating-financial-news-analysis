@@ -11,8 +11,6 @@ My approach involves curating financial news RSS feeds (RU/EN), filtering them u
 
 ![Automating Financial News and Economic Indicator Analysis (RSS, API) — regexp and semantic highlighting](images/economic-indicators.png)
 
-*
-
 1️⃣ First, news headlines are filtered by tags, for example, headlines containing the phrase "**Gold**" are selected.
 
 2️⃣ Next, among the selected headlines, those containing a trigger or two unique tags are chosen, for example, "*Rally*" or "**Dollar**" and "**Gold**." In the web version, such headlines are highlighted in 🟦 blue, while the rest are in ⬛ black.
@@ -58,7 +56,7 @@ If I haven't followed the news for a long time (for example, half a day), I foll
 
 ## Economic Indicators
 
-![Automating Economic Indicator Analysis (RSS, API)](images/economic-indicators.png)]
+![Automating Economic Indicator Analysis (RSS, API)](images/economic-indicators.png)
 
 To retrieve economic indicator data, I use several sources:
 
