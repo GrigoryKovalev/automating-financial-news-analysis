@@ -308,7 +308,7 @@ https://www.myfxbook.com/rss/forex-economic-calendar-events#calendar
 I also use the following sources for manual review or to receive email newsletters, which I forward to my Telegram bot:
 
 - 🍫 [cropgpt.ai/crop-data/cocoa](https://cropgpt.ai/crop-data/cocoa/overview)
-- ☕ [cropgpt.ai/crop-data/coffee](https://cropgpt.ai/crop-data/coffee/overview
-- 🌾 [cropgpt.ai/crop-data/wheat](https://cropgpt.ai/crop-data/wheat/overview
+- ☕ [cropgpt.ai/crop-data/coffee](https://cropgpt.ai/crop-data/coffee/overview)
+- 🌾 [cropgpt.ai/crop-data/wheat](https://cropgpt.ai/crop-data/wheat/overview)
 - 🌾 [sovecon.ru](https://sovecon.ru/blog/)
 - 🌡️ [tropicaltidbits.com/analysis/models/](https://www.tropicaltidbits.com/analysis/models/?model=gfs&region=us&pkg=T2ma&fh=384)
