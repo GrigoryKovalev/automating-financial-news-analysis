@@ -9,6 +9,10 @@
 
 My approach involves curating financial news RSS feeds (RU/EN), filtering them using regular expressions (tags \+ triggers with emojis \- exclusions), highlighting matched tags (🛢️ **нефть**, 🟡 **золото**, 🛢️ **oil**, 🟡 **gold**, etc.) and triggers (🟰 *на фоне*, ⬆️ *растет*, 🤝 *переговоры*, 🟰 *amid*, ⬆️ *rises*, 🤝 *talks*, etc.) in news headlines, building a relationship map of tags and triggers with match counts, and sending notifications to a Telegram bot. **This allows me to effortlessly stay focused on all important events and fundamental factors, separating causes and facts from forecasts and expectations.**
 
+[Automating Financial News and Economic Indicator Analysis (RSS, API) — regexp and semantic highlighting](/images/economic-indicators.png)
+
+*
+
 [![Automating Financial News and Economic Indicator Analysis (RSS, API) — regexp and semantic highlighting](/images/economic-indicators.png)](/images/economic-indicators.png)
 
 1️⃣ First, news headlines are filtered by tags, for example, headlines containing the phrase "**Gold**" are selected.
@@ -45,6 +49,8 @@ Separately, I use triggers indicating event context: "🟰 на фоне", "🟰
 
 ## Telegram Notifications and the Tag and Trigger Map
 
+[![Automating Financial News and Economic Indicator Analysis (RSS, API) — regexp and semantic highlighting](/images/economic-indicators.png)](/images/economic-indicators.png)
+
 Notifications in the Telegram bot also contain a list of tags found in the notification's headlines, and all corresponding triggers grouped by emoji. Also, as the first trigger for a tag, the daily bar percentage change for the corresponding instrument is displayed: "🟢 GOLD (+2.2%)", where the 🟢 symbol means the bar's closing price is above its midpoint; otherwise, "🔴 PLT (+1.9%)" is displayed. For example: 🏦 Nvidia\* (6) • 🔴 SPYF (-1%) • 🟰 (2) • 🎯 (2) • ⬇️ (1).
 
 Links between tickers and tags or tag groups are configured in the Telegram bot. Tickers for the TradingView widget are also configured there — a 5-minute real-time chart with daily percentage change displayed at the bottom of the web page. The widget contains only tickers for matched tags or tag groups, sorted by the number of matched occurrences (from highest to lowest).
@@ -53,6 +59,8 @@ Links between tickers and tags or tag groups are configured in the Telegram bot.
 If I haven't followed the news for a long time (for example, half a day), I follow the (✨ Summary) link to a Google AI prompt included in every news notification in the Telegram bot. The prompt specifies analyzing the news headlines at the link, creating a summary and a sentiment table, and checking which news did not make it into the RSS feed. This way, I quickly focus on the news background.
 
 ## Economic Indicators
+
+[![Automating Financial News and Economic Indicator Analysis (RSS, API) — regexp and semantic highlighting](/images/economic-indicators.png)](/images/economic-indicators.png)
 
 To retrieve economic indicator data, I use several sources:
 
