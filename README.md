@@ -63,7 +63,7 @@ To retrieve economic indicator data, I use several sources:
 * [Myfxbook RSS](https://www.myfxbook.com/rss) — contains actual values and forecasts, though a Cloudflare human verification check occasionally appears.  
 * [TradingView webhooks](https://www.tradingview.com/support/solutions/43000529348-how-to-configure-webhook-alerts/) — triggered upon receiving an alert on a 15-minute bar in a custom indicator that pulls economic indicator data. This requires a paid subscription. There are delays when updating actual values, though previous values can be retrieved for any period. An example of retrieving economic indicator data and CFTC reports can be seen in my open-source [ACS indicator](https://www.tradingview.com/script/XVTv4vxn-automatic-comparison-of-symbols-depending-on-custom-list/).  
 * [CSV from ForexFactory](http://forexfactory.com) — weekly export of forecasts and previous values.  
-* APIs for US data: [EIA](https://www.eia.gov/opendata/documentation.php%20https://www.eia.gov/opendata/documentation.php) — for oil and gas inventories; [FRED](https://fred.stlouisfed.org/docs/api/fred/?ref=free-for-dev.com) — for all other indicators, except data from ISM (Manufacturing PMI/Prices, Services PMI/Prices) and CB (Consumer Confidence).  
+* APIs for US data: [EIA](https://www.eia.gov/opendata/documentation.php) — for oil and gas inventories; [FRED](https://fred.stlouisfed.org/docs/api/fred/?ref=free-for-dev.com) — for all other indicators, except data from ISM (Manufacturing PMI/Prices, Services PMI/Prices) and CB (Consumer Confidence).  
 * China data API — [ChinaData](https://chinadata.live/api-docs/);  
 * Russia data API — [Roschart](https://roschart.ru/docs).
 
