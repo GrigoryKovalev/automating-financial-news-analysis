@@ -9,7 +9,7 @@
 
 My approach involves curating financial news RSS feeds (RU/EN), filtering them using regular expressions (tags \+ triggers with emojis \- exclusions), highlighting matched tags (🛢️ **нефть**, 🟡 **золото**, 🛢️ **oil**, 🟡 **gold**, etc.) and triggers (🟰 *на фоне*, ⬆️ *растет*, 🤝 *переговоры*, 🟰 *amid*, ⬆️ *rises*, 🤝 *talks*, etc.) in news headlines, building a relationship map of tags and triggers with match counts, and sending notifications to a Telegram bot. **This allows me to effortlessly stay focused on all important events and fundamental factors, separating causes and facts from forecasts and expectations.**
 
-[![Automating Financial News and Economic Indicator Analysis (RSS, API) (RSS, API) — regexp and semantic highlighting]([https://grigorykovalev.github.io/online-business-card/example/example.gif](https://github.com/GrigoryKovalev/automating-financial-news-analysis/images/economic-indicators.png))](https://github.com/GrigoryKovalev/automating-financial-news-analysis/images/economic-indicators.png)
+[![Automating Financial News and Economic Indicator Analysis (RSS, API) (RSS, API) — regexp and semantic highlighting](https://github.com/GrigoryKovalev/automating-financial-news-analysis/images/economic-indicators.png)](https://github.com/GrigoryKovalev/automating-financial-news-analysis/images/economic-indicators.png)
 
 1️⃣ First, news headlines are filtered by tags, for example, headlines containing the phrase "**Gold**" are selected.
 
