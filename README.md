@@ -29,9 +29,9 @@ RSS feeds, tags, triggers, and exclusions are managed via the Telegram bot. Sear
 
 Lists of tags, triggers, and exclusions are converted into regular expressions (regexp) without emojis; case is ignored, and repeated spaces are replaced with a single one. Emojis are stored separately in a pattern-to-emoji lookup array. For example:
 
-* **tags**: \\b(золот(\\S){0,1}(\\S){0,1}\|нефт(\\S){0,1}(\\S){0,1}\|газ(\\S){0,1}(\\S){0,1}\|Газпром(\\S){0,1}\|Лукойл(\\S){0,1}\|Полюс(\\S){0,1}\|Сбер(\\S){0,1}\|Gold\|Oil\|Gas)\\b  
-* **triggers**: \\b(ВОСА\|МСФО\|раст(\\S){0,1}(\\S){0,1}\|пада(\\S){0,1}(\\S){0,1}\|эскалац(\\S){0,1}(\\S){0,1}\|на\\sфоне\|из\\-за\|после\|rise(\\S){0,1}\|fall(\\S){0,1}(\\S){0,1}(\\S){0,1}\|escalat(\\S){0,1}(\\S){0,1}(\\S){0,1}\|amid\|as\|after)\\b  
-* **exclusions**: \\b(прогноз(\\S){0,1}(\\S){0,1}\|могут\|газе\|город\\sгаз\|сектор\\sгаза\|soybean(\\S){0,1})\\b
+* **tags**: `\\b(золот(\\S){0,1}(\\S){0,1}\|нефт(\\S){0,1}(\\S){0,1}\|газ(\\S){0,1}(\\S){0,1}\|Газпром(\\S){0,1}\|Лукойл(\\S){0,1}\|Полюс(\\S){0,1}\|Сбер(\\S){0,1}\|Gold\|Oil\|Gas)\\b`
+* **triggers**: `\\b(ВОСА\|МСФО\|раст(\\S){0,1}(\\S){0,1}\|пада(\\S){0,1}(\\S){0,1}\|эскалац(\\S){0,1}(\\S){0,1}\|на\\sфоне\|из\\-за\|после\|rise(\\S){0,1}\|fall(\\S){0,1}(\\S){0,1}(\\S){0,1}\|escalat(\\S){0,1}(\\S){0,1}(\\S){0,1}\|amid\|as\|after)\\b` 
+* **exclusions**: `\\b(прогноз(\\S){0,1}(\\S){0,1}\|могут\|газе\|город\\sгаз\|сектор\\sгаза\|soybean(\\S){0,1})\\b`
 
 By default, the web version displays matched tags in Russian and English, along with all their corresponding 📌 triggers grouped by emoji. You can also switch to displaying each individual trigger with text by enabling the headline display mode (by clicking 📌) containing a trigger or two unique tags. In the search bar, while the cursor is not placed in it, all tags grouped by emoji are displayed. Tags and triggers are sorted by the number of matched occurrences (from highest to lowest). For example, when clicking on the tag "🛢️ нефт\*\* (4)", headlines will first be displayed for all tags "🛢️ нефт\*\* (4)", "🛢️ Crude (2)", "🛢️ Oil (2)" of the "🛢️" group and their corresponding triggers "⬇️ снизил\*\*\* (1)", "⬆️ раст\*\* (1)", "🔄 retreat (1)". Only upon a second click will headlines strictly for the tag "🛢️ нефт\*\* (4)" and its corresponding triggers be displayed. The same happens when clicking on a trigger.
 
