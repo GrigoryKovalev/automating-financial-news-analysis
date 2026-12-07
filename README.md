@@ -3,7 +3,7 @@
 - [My Approach](#my-approach)
 - [Telegram Notifications and the Tag and Trigger Map](#telegram-notifications-and-the-tag-and-trigger-map)
 - [Economic Indicators](#economic-indicators)
-- [Tags, triggers, exceptions, and sources](#tags-triggers-exceptions-and-rss-urls)
+- [Tags, Triggers, Exceptions and RSS URLs](#tags-triggers-exceptions-and-rss-urls)
 
 ## My Approach
 
@@ -76,7 +76,7 @@ I also track the Geopolitical Risk Index (GPR Index). I retrieve the latest data
 
 I display the GPR\_AI emoji in the news feed "😐 E-indicators", while detailed values can be viewed on the indicators page. When the level changes, I send a Telegram notification.
 
-## Tags, triggers, exceptions, and RSS URLs
+## Tags, Triggers, Exceptions and RSS URLs
 
 - [Tags](#tags)
 - [Triggers](#triggers)
