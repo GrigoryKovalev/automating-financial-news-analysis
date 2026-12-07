@@ -81,8 +81,8 @@ I display the GPR\_AI emoji in the news feed "😐 E-indicators", while detailed
 - [Tags](#tags)
 - [Triggers](#triggers)
 - [Groups by Emoji](#groups-by-emoji)
-  - [Tags](#tags-1)
-  - [Triggers](#triggers-1)
+  - [Tags groups](#tags-groups)
+  - [Triggers groups](#triggers-groups)
 - [Exceptions](#exceptions)
 - [RSS URLs](#rss-urls)
 
