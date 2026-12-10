@@ -291,9 +291,9 @@ https://smart-lab.ru/news/rss/
 https://www.finam.ru/analysis/conews/rsspoint  
 https://www.finam.ru/analysis/nslent/rsspoint/  
 https://www.finam.ru/international/advanced/rsspoint  
-https://ru.investing.com/rss/286.rss  
 https://ru.investing.com/rss/news_285.rss  
-https://ru.investing.com/rss/news_95.rss  
+https://ru.investing.com/rss/news_25.rss  
+https://ru.investing.com/rss/news_11.rss  
 https://russiatoday.ru/rss  
 https://ria.ru/export/rss2/archive/index.xml#РИА  
 https://tass.ru/rss/v2.xml#ТАСС  
@@ -301,6 +301,9 @@ https://www.interfax.ru/rss.asp#Интерфакс
 https://rssexport.rbc.ru/rbcnews/news/30/full.rss#РБК  
 https://cms.zerohedge.com/fullrss2.xml  
 https://www.barchart.com/news/authors/rss  
+https://www.investing.com/rss/news_285.rss  
+https://www.investing.com/rss/news_25.rss  
+https://www.investing.com/rss/news_11.rss  
 https://www.myfxbook.com/rss/forex-economic-calendar-events#calendar
 
 ## Additional Sources
