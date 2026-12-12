@@ -2,6 +2,8 @@
 
 > [Автоматизация анализа финансовых новостей и экономических индикаторов (RSS, API) — regexp и семантическая подсветка](README.ru.md)
 
+***
+
 - [My Approach](#my-approach)
 - [Telegram Notifications and the Tag and Trigger Map](#telegram-notifications-and-the-tag-and-trigger-map)
 - [Economic Indicators](#economic-indicators)
