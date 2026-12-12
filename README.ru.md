@@ -66,4 +66,4 @@
 
 Смайлик GPR\_AI я отображаю в ленте новостей «😐 E-indicators», а на странице индикаторов можно посмотреть детальные значения. Когда уровень меняется, я отправляю уведомление Telegram.
 
-> [Теги, триггеры, исключения и RSS-источники](https://github.com/GrigoryKovalev/automating-financial-news-analysis#tags-triggers-exceptions-and-rss-urls)
+> [Теги, триггеры, исключения и RSS-источники](README.md#tags-triggers-exceptions-and-rss-urls)
