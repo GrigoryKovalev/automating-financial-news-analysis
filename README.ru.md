@@ -68,4 +68,4 @@
 
 ***
 
-> [Теги, триггеры, исключения и RSS-источники](README.md#tags-triggers-exceptions-and-rss-urls)
+> [Теги, триггеры, исключения и RSS-источники](README.md#tags-triggers-exceptions-and-rss-urls), включая [дополнительные источники](README.md#additional-sources), которые я просматриваю вручную.
