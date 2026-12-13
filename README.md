@@ -5,7 +5,7 @@
 ***
 
 - [My Approach](#my-approach)
-- [Telegram Notifications and the Tag and Trigger Map](#telegram-notifications-and-the-tag-and-trigger-map)
+- [Telegram Notifications, and the Tag and Trigger Map](#telegram-notifications-and-the-tag-and-trigger-map)
 - [Economic Indicators](#economic-indicators)
 - [Tags, Triggers, Exceptions and RSS URLs](#tags-triggers-exceptions-and-rss-urls)
 - [Additional Sources](#additional-sources)
@@ -48,7 +48,7 @@ Then, for each part of the headline, the presence of a tag and a trigger "💲 *
 
 Separately, I use triggers indicating event context: "🟰 на фоне", "🟰 из\-за", "🟰 после", "🟰 ожидании" (в ожидании, на ожидании), as well as English variants "🟰 as", "🟰 amid", "🟰 after", "🟰 following", "🟰 ahead of". They allow highlighting headlines that contain indications of causes and circumstances of events, preceding events, and expectations of upcoming events. Such triggers can be used to separately view the corresponding headlines.
 
-## Telegram Notifications and the Tag and Trigger Map
+## Telegram Notifications, and the Tag and Trigger Map
 
 ![Automating Financial News Analysis — Telegram Notifications and Tag and Trigger Map](images/telegram-notifications-and-tag-and-trigger-map.png)
 
