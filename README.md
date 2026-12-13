@@ -302,15 +302,14 @@ https://rssexport.rbc.ru/rbcnews/news/30/full.rss#РБК
 https://cms.zerohedge.com/fullrss2.xml  
 https://www.barchart.com/news/authors/rss  
 https://www.investing.com/rss/news_285.rss   
-https://www.myfxbook.com/rss/forex-economic-calendar-events#calendar
-
+https://www.myfxbook.com/rss/forex-economic-calendar-events#calenda
 ## Additional Sources
 
 I also use the following sources for manual review or to receive email newsletters, which I forward to my Telegram bot:
 
-- 🏦 [cnbc.com/cnbc-live](https://www.cnbc.com/cnbc-live/)
+- 🏦 [cnbc.com/cnbc-live](https://www.cnbc.com/cnbc-live/) — for example, I reading comments during the 🔉 Fed press conference.
 - 🍫 [cropgpt.ai/crop-data/cocoa](https://cropgpt.ai/crop-data/cocoa/overview)
 - ☕ [cropgpt.ai/crop-data/coffee](https://cropgpt.ai/crop-data/coffee/overview)
 - 🌾 [cropgpt.ai/crop-data/wheat](https://cropgpt.ai/crop-data/wheat/overview)
 - 🌾 [sovecon.ru](https://sovecon.ru/blog/)
-- 🌡️ [tropicaltidbits.com/analysis/models](https://www.tropicaltidbits.com/analysis/models/?model=gfs&region=us&pkg=T2ma&fh=384)
+- 🌡️ [tropicaltidbits.com/analysis/models](https://www.tropicaltidbits.com/analysis/models/?model=gfs&region=us&pkg=T2ma&fh=384) — for example, I look at weather forecasts in the U.S. to identify temperature anomalies when analyzing ⛽️ natural gas (Henry Hub) futures.
