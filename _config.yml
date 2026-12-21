@@ -1,3 +1,4 @@
-markdown: kramdown
-kramdown:
-  input: GFM
+markdown: CommonMarkGhPages
+commonmark:
+  options: ["UNSAFE"]
+  extensions: ["strikethrough", "autolink", "table", "tagfilter"]
