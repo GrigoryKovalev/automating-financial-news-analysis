@@ -13,16 +13,19 @@
     </div>
     <script>
       document.querySelectorAll('h1, h2, h3, h4').forEach(el => {
-        if (!el.id || /^-+$/.test(el.id)) {
+        if (/[а-яё]/i.test(el.textContent)) {
           el.id = el.textContent.trim().toLowerCase()
             .replace(/[^\p{L}\p{N}\s-]/gu, '')
             .replace(/\s+/g, '-');
         }
       });
-      if (location.hash) {
+      function goToHash() {
+        if (!location.hash) return;
         const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
         if (target) target.scrollIntoView();
       }
+      goToHash();
+      window.addEventListener('hashchange', goToHash);
     </script>
   </body>
 </html>
