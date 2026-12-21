@@ -1,6 +1,6 @@
 # Automating Financial News and Economic Indicator Analysis (RSS, API) — regexp and semantic highlighting
 
-> [Автоматизация анализа финансовых новостей и экономических индикаторов (RSS, API) — regexp и семантическая подсветка](README.ru.md)&nbsp;↗
+> [Автоматизация анализа финансовых новостей и экономических индикаторов (RSS, API) — regexp и семантическая подсветка](ru/README.md)&nbsp;↗
 >
 > 🔔 Public Telegram channel with financial news alerts [@GrigoryKovTradeNews](https://t.me/GrigoryKovTradeNews)&nbsp;↗.
 
