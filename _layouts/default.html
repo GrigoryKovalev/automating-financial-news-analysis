@@ -11,5 +11,18 @@
     <div class="container-lg px-3 my-5 markdown-body">
       {{ content }}
     </div>
+    <script>
+      document.querySelectorAll('h1, h2, h3, h4').forEach(el => {
+        if (!el.id || /^-+$/.test(el.id)) {
+          el.id = el.textContent.trim().toLowerCase()
+            .replace(/[^\p{L}\p{N}\s-]/gu, '')
+            .replace(/\s+/g, '-');
+        }
+      });
+      if (location.hash) {
+        const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (target) target.scrollIntoView();
+      }
+    </script>
   </body>
 </html>
