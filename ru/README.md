@@ -12,7 +12,7 @@
 
 Мой способ включает подбор RSS-источников с финансовыми новостями (RU/EN), фильтрацию с помощью регулярных выражений (**теги** \+ *триггеры* с ЭМОДЗИ \- ~~исключения~~), выделение в заголовках новостей найденных тегов (🛢️ **нефть**, 🟡 **золото** и т.д.) и триггеров (🟰 *на фоне*, ⬆️ *растет*, 🤝 *переговоры* и т.д.), построение карты связей тегов и триггеров с подсчетом количества найденных совпадений, и отправка уведомлений в Telegram-бота. **Это позволяет мне без труда быть в фокусе всех важных событий и фундаментальных факторов, отделяя причины и факты от прогнозов и ожиданий.**
 
-![Automating Financial News and Economic Indicator Analysis (RSS, API) — regexp and semantic highlighting](images/my-approach.png)
+![Automating Financial News and Economic Indicator Analysis (RSS, API) — regexp and semantic highlighting](../images/my-approach.png)
 
 1️⃣ Сначала новостные заголовки фильтруются по тегам, например, отбираются заголовки, которые содержат фразу «**Gold**».
 
@@ -48,7 +48,7 @@
 
 ## Уведомления в Telegram и карта тегов и триггеров
 
-![Automating Financial News Analysis — Telegram Notifications and Tag and Trigger Map](images/telegram-notifications-and-tag-and-trigger-map.png)
+![Automating Financial News Analysis — Telegram Notifications and Tag and Trigger Map](../images/telegram-notifications-and-tag-and-trigger-map.png)
 
 Уведомления в Telegram-боте также содержат список тегов, найденных в заголовках уведомления, и все соответствующие им триггеры, сгруппированные по эмодзи. Также в качестве первого триггера для тега отображается процентное изменение дневного бара для соответствующего инструмента «🟢 GOLD (+2.2%)», где символ 🟢 означает, что цена закрытия бара выше его середины, иначе отображается «🔴 PLT (+1.9%)». Например: 🏦 Nvidia\* (6) · 🔴 SPYF (-1%) · 🟰 (2) · 🎯 (2) · ⬇️ (1).
 
@@ -60,7 +60,7 @@
 
 ## Экономические индикаторы
 
-![Automating Economic Indicator Analysis (RSS, API)](images/economic-indicators.png)
+![Automating Economic Indicator Analysis (RSS, API)](../images/economic-indicators.png)
 
 Для получения данных экономических индикаторов я использую несколько источников:
 
