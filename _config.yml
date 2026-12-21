@@ -1,4 +1,1 @@
-markdown: CommonMarkGhPages
-commonmark:
-  options: ["UNSAFE"]
-  extensions: ["strikethrough", "autolink", "table", "tagfilter"]
+markdown: GFM
