@@ -5,8 +5,8 @@
 - [Мой подход](#мой-подход)
 - [Уведомления в Telegram, и карта тегов и триггеров](#уведомления-в-telegram-и-карта-тегов-и-триггеров)
 - [Экономические индикаторы](#экономические-индикаторы)
-- [Теги, триггеры, исключения и RSS-источники](README.md#tags-triggers-exceptions-and-rss-urls)&nbsp;↗
-- [Дополнительные источники](README.md#additional-sources)&nbsp;↗
+- [Теги, триггеры, исключения и RSS-источники](../README.md#tags-triggers-exceptions-and-rss-urls)&nbsp;↗
+- [Дополнительные источники](../README.md#additional-sources)&nbsp;↗
 
 ## Мой подход
 
