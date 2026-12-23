@@ -2,7 +2,7 @@
 
 > [Автоматизация анализа финансовых новостей и экономических индикаторов (RSS, API) — regexp и семантическая подсветка](ru/README.md)&nbsp;↗
 >
-> 🔔 Public Telegram channel with financial news alerts [@GrigoryKovTradeNews](https://t.me/GrigoryKovTradeNews)&nbsp;↗.
+> 🔔 Public Telegram channel with financial news alerts [@GrigoryKovTradeNews](https://t.me/GrigoryKovTradeNews)&nbsp;↗
 
 - [My Approach](#my-approach)
 - [Telegram Notifications, and the Tag and Trigger Map](#telegram-notifications-and-the-tag-and-trigger-map)
